@@ -3,7 +3,7 @@
  * ----------------------------------------------------------------------------------------------------
  * Plugin Name:		Add Open Graph Tags
  * Description:		Attach rich photos to social media posts, helping to drive traffic to your website.
- * Version:			2.0.6
+ * Version:			2.0.7
  * Requires CP:		1.0
  * Requires PHP: 	8.2
  * Author:			azurecurve

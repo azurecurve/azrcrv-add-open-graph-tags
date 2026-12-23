@@ -34,6 +34,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 2.0.7](https://github.com/azurecurve/azrcrv-add-open-graph-tags/releases/tag/v2.0.7)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.6](https://github.com/azurecurve/azrcrv-add-open-graph-tags/releases/tag/v2.0.6)
 
 * Remove last traces of jQuery to avoid deprecation notices.
